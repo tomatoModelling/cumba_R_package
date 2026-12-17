@@ -1,0 +1,55 @@
+"sito","variabile","fase","cal","lo","hi","n"
+"Badajoz, Spain","brix","Reproductive",-0.409484346446005,-1.01448964219588,-0.339769697733054,7
+"Badajoz, Spain","brix","Ripening",-0.0203232058793832,-0.0744040482033774,-0.0172350169547069,7
+"Badajoz, Spain","brix","Vegetative",0.0144143995724856,0.0112665213821065,0.0331857128246411,7
+"Badajoz, Spain","irrigation","Reproductive",53.3194560030377,53.3194560030377,53.3194560030377,7
+"Badajoz, Spain","irrigation","Ripening",37.7492315358327,37.7492315358327,37.7492315358327,7
+"Badajoz, Spain","irrigation","Vegetative",70.3800316490429,70.3800316490429,70.3800316490429,7
+"Badajoz, Spain","yield","Reproductive",21.6171501680357,17.6244690437401,27.5685664950582,7
+"Badajoz, Spain","yield","Ripening",5.52122165531292,4.5014536787359,6.30203515022992,7
+"Badajoz, Spain","yield","Vegetative",11.8961155283843,9.69890657376198,13.5784692032666,7
+"Foggia, clay","brix","Reproductive",-0.397138037196253,NA,NA,1
+"Foggia, clay","brix","Ripening",-0.0182598402382455,NA,NA,1
+"Foggia, clay","brix","Vegetative",0.00399652726107193,NA,NA,1
+"Foggia, clay","irrigation","Reproductive",56.9535001352647,NA,NA,1
+"Foggia, clay","irrigation","Ripening",31.4258952031678,NA,NA,1
+"Foggia, clay","irrigation","Vegetative",64.966741234315,NA,NA,1
+"Foggia, clay","yield","Reproductive",20.6194908216563,NA,NA,1
+"Foggia, clay","yield","Ripening",4.7436093381143,NA,NA,1
+"Foggia, clay","yield","Vegetative",10.2694574809789,NA,NA,1
+"Foggia, loam (Open-Meteo)","brix","Reproductive",-0.401118949057288,-0.993328432848342,-0.333330723822609,7
+"Foggia, loam (Open-Meteo)","brix","Ripening",-0.0148758821002832,-0.0636439764001436,-0.0120911403406276,7
+"Foggia, loam (Open-Meteo)","brix","Vegetative",0.00458618088636847,0.00245978470854675,0.00906422405626293,7
+"Foggia, loam (Open-Meteo)","irrigation","Reproductive",51.3801983975974,51.3801983975974,51.3801983975974,7
+"Foggia, loam (Open-Meteo)","irrigation","Ripening",34.4513731606464,34.4513731606464,34.4513731606464,7
+"Foggia, loam (Open-Meteo)","irrigation","Vegetative",60.4532922148159,60.4532922148159,60.4532922148159,7
+"Foggia, loam (Open-Meteo)","yield","Reproductive",20.2402519113477,16.5018834802994,26.1561020386302,7
+"Foggia, loam (Open-Meteo)","yield","Ripening",4.83803074890627,3.94444792694538,5.52222709772208,7
+"Foggia, loam (Open-Meteo)","yield","Vegetative",11.1815497001879,9.11632083878521,12.7628491742981,7
+"Foggia, sand","brix","Reproductive",-0.26884470288344,NA,NA,1
+"Foggia, sand","brix","Ripening",-0.0100763694109891,NA,NA,1
+"Foggia, sand","brix","Vegetative",0.00640590239124695,NA,NA,1
+"Foggia, sand","irrigation","Reproductive",47.8456708759312,NA,NA,1
+"Foggia, sand","irrigation","Ripening",39.3730593901415,NA,NA,1
+"Foggia, sand","irrigation","Vegetative",22.4634300819499,NA,NA,1
+"Foggia, sand","yield","Reproductive",10.8965912315909,NA,NA,1
+"Foggia, sand","yield","Ripening",3.57342200787351,NA,NA,1
+"Foggia, sand","yield","Vegetative",1.64781829089039,NA,NA,1
+"Foggia, loam","brix","Reproductive",-0.36732087069006,NA,NA,1
+"Foggia, loam","brix","Ripening",-0.0185730939217215,NA,NA,1
+"Foggia, loam","brix","Vegetative",0.00794249956882729,NA,NA,1
+"Foggia, loam","irrigation","Reproductive",50.4552412804118,NA,NA,1
+"Foggia, loam","irrigation","Ripening",28.5192823299801,NA,NA,1
+"Foggia, loam","irrigation","Vegetative",67.2331098701013,NA,NA,1
+"Foggia, loam","yield","Reproductive",20.4597236092036,NA,NA,1
+"Foggia, loam","yield","Ripening",4.6576428184014,NA,NA,1
+"Foggia, loam","yield","Vegetative",11.3005719213571,NA,NA,1
+"Kairouan, Tunisia","brix","Reproductive",-0.420584503741827,-1.03585052239603,-0.353218655674918,7
+"Kairouan, Tunisia","brix","Ripening",-0.0325457812373366,-0.114791246208604,-0.0250704761135823,7
+"Kairouan, Tunisia","brix","Vegetative",0.011700566800752,0.00885874513017993,0.0251955004127407,7
+"Kairouan, Tunisia","irrigation","Reproductive",62.0197728116925,62.0197728116925,62.0197728116925,7
+"Kairouan, Tunisia","irrigation","Ripening",49.5231984373394,49.5231984373394,49.5231984373394,7
+"Kairouan, Tunisia","irrigation","Vegetative",83.3035936642485,83.3035936642485,83.3035936642485,7
+"Kairouan, Tunisia","yield","Reproductive",19.5246541513097,15.91845641098,24.6140883373528,7
+"Kairouan, Tunisia","yield","Ripening",4.16140143719158,3.39279184528219,4.74990858339621,7
+"Kairouan, Tunisia","yield","Vegetative",10.5786747300391,8.62479669401811,12.0747153716263,7
